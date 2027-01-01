@@ -48,15 +48,19 @@ Judge a claim by what was known when it was published. Report later evidence as 
 
 ## 3. Give a verdict for each claim
 
-| Verdict | Use it when |
-| --- | --- |
-| Supported | The origin says the same, with the same scope and certainty |
-| Misleading | The parts are accurate, but the wording, selection or missing context leads to a conclusion the evidence does not support |
-| Unsupported | The story gives no basis, and a search you describe found none |
-| Contradicted | Stronger evidence says otherwise |
-| Unverified | The evidence that would settle it could not be read |
+Every claim gets exactly one of these five verdicts. Use the word as written here, or its fixed translation, with nothing added. Put any nuance in the reason column.
 
-Give no overall score. One wrong central claim outweighs ten correct details. A small slip, such as a wrong date in a caption, belongs in the table and not in the conclusion.
+| Verdict | In Chinese | Use it when |
+| --- | --- | --- |
+| Supported | 成立 | The origin says the same, with the same scope and certainty |
+| Misleading | 误导 | The parts are accurate, but the wording, selection or missing context leads to a conclusion the evidence does not support |
+| Unsupported | 缺乏依据 | The story gives no basis, and a search you describe found none |
+| Contradicted | 与证据相反 | Stronger evidence says otherwise |
+| Unverified | 无法核实 | The evidence that would settle it could not be read |
+
+For another language, choose one translation for each word and keep it throughout the report. A wrong date, name or figure is Contradicted, however small.
+
+Give no overall score. One wrong central claim outweighs ten correct details. A small slip, such as a wrong date in a caption, goes in the table only. Leave it out of the conclusion and the main finding, even when it is the clearest error you found.
 
 ## 4. Argue the other side
 
@@ -66,9 +70,9 @@ Describe the error. Say nothing about motive unless there is direct evidence. Le
 
 ## 5. The report
 
-Use this layout, with the headings in the user's language. Keep it short enough to read in three minutes.
+Use this layout, with the headings in the user's language. Keep it short enough to read in three minutes. The report is about the story only: say nothing about installing or loading this skill, files on the user's computer, or how your tools behaved. Searches and failed page visits that affect a verdict do belong in it. If the user also asked you to install something, confirm that in one line outside the report.
 
-1. **Conclusion.** One or two sentences: who said what, and what is right or wrong with it.
+1. **Conclusion.** One or two sentences: who said what, and what is right or wrong with its central claim. No small slips here.
 2. **What was checked.** Headline, outlet, date, link, and when you read it.
 3. **Claims.** A table with the exact words, the verdict, the reason in one sentence, and the link that decides it.
 4. **Main finding in detail.** The story's words next to the source's words, with any calculation.
