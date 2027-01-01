@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fact-check a story"
+  short_description: "Give it a link and get a full report with sources"
+  default_prompt: "Use $factcheck to check this story and give me the full report."

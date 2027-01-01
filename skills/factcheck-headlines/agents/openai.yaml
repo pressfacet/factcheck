@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check a headline"
+  short_description: "Test whether a headline says more than its story"
+  default_prompt: "Use $factcheck-headlines to check whether this headline is misleading."

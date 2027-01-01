@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review before publishing"
+  short_description: "Challenge a finished fact-check before it is published"
+  default_prompt: "Use $factcheck-review to review this fact-check before it is published."

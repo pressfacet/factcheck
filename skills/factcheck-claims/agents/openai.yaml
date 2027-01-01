@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fact-check a story"
+  short_description: "Break a story into claims and reach a verdict on each"
+  default_prompt: "Use $factcheck-claims to check this article against public sources."

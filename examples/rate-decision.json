@@ -1,0 +1,15 @@
+{
+  "published": { "since": "2026-12-09T19:00:00Z", "until": "2026-12-09T21:00:00Z" },
+  "seen": { "since": "2026-12-09T19:00:00Z", "until": "2026-12-09T22:00:00Z" },
+  "query": {
+    "fields": ["title"],
+    "match": "A AND B",
+    "rules": ["(?i)\\b(?:fed|federal reserve|fomc)\\b", "(?i)\\b(?:rates?|cuts?|holds?|hikes?|raises?)\\b"]
+  },
+  "labels": {
+    "raise": ["raise", "raises", "raised", "hike", "hikes", "hiked"],
+    "inflation": ["inflation", "prices"],
+    "jobs": ["job", "jobs", "employment", "unemployment"],
+    "president": ["Trump", "president"]
+  }
+}

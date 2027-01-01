@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare coverage for fairness"
+  short_description: "Compare how outlets treat the same event or similar people"
+  default_prompt: "Use $factcheck-fairness to check whether this coverage is fair."

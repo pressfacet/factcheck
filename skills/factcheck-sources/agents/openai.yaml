@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace a claim to its source"
+  short_description: "Follow a quote, claim or document back to its origin"
+  default_prompt: "Use $factcheck-sources to find where this claim first came from."

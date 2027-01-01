@@ -1,0 +1,12 @@
+{
+  "name": "pressfacet",
+  "description": "News fact-checking skills from PressFacet",
+  "owner": { "name": "PressFacet" },
+  "plugins": [
+    {
+      "name": "factcheck",
+      "source": "./",
+      "description": "Give it a news story and get one complete fact-check report with sources."
+    }
+  ]
+}

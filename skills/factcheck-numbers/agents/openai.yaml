@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check the numbers"
+  short_description: "Test statistics, percentages, rankings and comparisons"
+  default_prompt: "Use $factcheck-numbers to check the numbers in this article."

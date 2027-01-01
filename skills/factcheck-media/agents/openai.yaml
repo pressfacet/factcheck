@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify a picture or video"
+  short_description: "Find the original and check who, when and where"
+  default_prompt: "Use $factcheck-media to check whether this picture shows what the caption says."

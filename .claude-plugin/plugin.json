@@ -1,0 +1,7 @@
+{
+  "name": "factcheck",
+  "version": "1.0.0",
+  "description": "Give it a news story and get one complete fact-check report with sources.",
+  "author": { "name": "PressFacet", "url": "https://pressfacet.com" },
+  "license": "MIT"
+}
