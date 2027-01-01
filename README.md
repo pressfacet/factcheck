@@ -40,6 +40,10 @@ To install these as well, replace `-s factcheck` with `-s '*'`.
 
 The standards and projects we drew on are in [SOURCES.md](SOURCES.md).
 
+### Reports and their data
+
+Every report we publish is in [pressfacet/investigations](https://github.com/pressfacet/investigations), with the stories it compared as CSV and JSON where there is a comparison.
+
 ### Compare coverage of one event
 
 Needs Node.js 22 or later, and nothing else.
@@ -96,6 +100,10 @@ codex '$factcheck https://example.com/story'
 </details>
 
 参考过的行业标准和项目见 [SOURCES.md](SOURCES.md)。
+
+### 报告与数据
+
+我们发布的每篇报告都放在 [pressfacet/investigations](https://github.com/pressfacet/investigations)，做了报道对照的附逐篇数据（CSV 和 JSON）。
 
 ### 对照同一事件的报道
 
